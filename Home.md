@@ -4,7 +4,7 @@
 
 1. [casim](/MetOffice/casim) The Cloud and AeroSol Interacting Microphysics (CASIM) component of the Met Office-NERC Cloud (MONC) Model.
 1. [fab](/MetOffice/fab) Flexible build system for scientific software.
-1. [jules](/MetOffice/jules) The Joint UK Land Environment Simulator.
+1. [jules](/MetOffice/jules) The Joint UK Land Environment Simulator. (tbc)
 1. [lfric_apps](/MetOffice/lfric_apps) LFRic-based science applications and libraries.
 1. [lfric_core](/MetOffice/lfric_core) LFRic infrastructure.
 1. [moci](/MetOffice/moci) Met Office Coupling Infrastructure.
